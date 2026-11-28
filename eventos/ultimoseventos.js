@@ -1,4 +1,4 @@
-window.ULTIMOS_EVENTOS = [
+window.ULTIMOS_EVENTOS = [ 
   {
     competencia: "Copa Libertadores",
     nombre: "Palmeiras vs Estudiantes de La Plata",
