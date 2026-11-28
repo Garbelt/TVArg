@@ -54,48 +54,51 @@
             overscroll-behavior: contain;
         }
 
-        .partido {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            background: #222;
-            border: 1px solid #383838;
-            border-radius: 5px;
-            padding: 6px 10px;
-            margin-bottom: 5px;
-            min-height: 38px;
-        }
 
-        .horario {
-            flex: 0 0 48px;
-            color: #80cbc4;
-            font-size: 14px;
-            font-weight: bold;
-            margin: 0;
-        }
+.partido {
+    display: grid;
+    grid-template-columns: 155px minmax(0, 1fr) 100px 65px;
+    align-items: center;
+    gap: 12px;
+    background: #222;
+    border: 1px solid #383838;
+    border-radius: 5px;
+    padding: 6px 10px;
+    margin-bottom: 5px;
+    min-height: 38px;
+}
 
-        .competencia {
-            flex: 0 0 42px;
-            color: #80cbc4;
-            font-size: 12px;
-            margin: 0;
-        }
+.competencia {
+    color: #80cbc4;
+    font-size: 12px;
+    margin: 0;
+    white-space: nowrap;
+}
 
-        .nombrePartido {
-            flex: 1;
-            min-width: 0;
-            font-size: 14px;
-            font-weight: bold;
-            margin: 0;
-        }
+.nombrePartido {
+    min-width: 0;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
 
-        .btnVer {
-            flex: 0 0 auto;
-            background: #80cbc4;
-            color: #121212;
-            padding: 5px 12px;
-            font-size: 13px;
-        }
+.horario {
+    color: #80cbc4;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.btnVer {
+    width: 100%;
+    background: #80cbc4;
+    color: #121212;
+    padding: 5px 8px;
+    font-size: 13px;
+}
+
 
         button {
             border: none;
